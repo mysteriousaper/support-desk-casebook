@@ -1,0 +1,10 @@
+row_num,first_name,last_name,email,zip,state,result
+2,David,Wright,david.wright.1example.net,75201,TX,reject: invalid email
+8,Michael,Anderson,michael.anderson.7@example.net,,TX,reject: missing zip
+13,Steven,Jackson,steven.jackson.12@example.net,,TX,reject: missing zip
+15,Michael,Smith,michael.smith@example.com,75243,TX,reject: already a customer
+28,Nancy,Hernandez,nancy.hernandez.27example.net,75204,TX,reject: invalid email
+33,David,Scott,david.scott@example.com,75201,TX,reject: already a customer
+46,Andrew,Thomas,andrew.thomas.45example.net,75230,TX,reject: invalid email
+52,Betty,Young,betty.young.51@example.net,,TX,reject: missing zip
+53,Joshua,Perez,joshua.perez.52@example.net,,TX,reject: missing zip

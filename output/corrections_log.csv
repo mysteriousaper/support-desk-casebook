@@ -1,0 +1,255 @@
+fixed_at,ticket,table_name,record_id,column_name,old_value,new_value,note
+2026-12-12 18:11:49.674179,SUP-1,appointments,50213,customer_id,1521,1047,moved from duplicate record
+2026-12-12 18:11:49.674179,SUP-1,appointments,50214,customer_id,1521,1047,moved from duplicate record
+2026-12-12 18:11:49.674179,SUP-1,appointments,50999,customer_id,1523,1230,moved from duplicate record
+2026-12-12 18:11:49.674179,SUP-1,appointments,51001,customer_id,1523,1230,moved from duplicate record
+2026-12-12 18:11:49.674179,SUP-1,appointments,51004,customer_id,1523,1230,moved from duplicate record
+2026-12-12 18:11:49.674179,SUP-1,appointments,51498,customer_id,1525,1339,moved from duplicate record
+2026-12-12 18:11:49.674179,SUP-1,appointments,51591,customer_id,1527,1362,moved from duplicate record
+2026-12-12 18:11:49.674179,SUP-1,appointments,51596,customer_id,1527,1362,moved from duplicate record
+2026-12-12 18:11:49.678674,SUP-1,customers,1521,status,active,merged,merged into 1047
+2026-12-12 18:11:49.678674,SUP-1,customers,1522,status,active,merged,merged into 1250
+2026-12-12 18:11:49.678674,SUP-1,customers,1523,status,active,merged,merged into 1230
+2026-12-12 18:11:49.678674,SUP-1,customers,1524,status,active,merged,merged into 1148
+2026-12-12 18:11:49.678674,SUP-1,customers,1525,status,active,merged,merged into 1339
+2026-12-12 18:11:49.678674,SUP-1,customers,1526,status,active,merged,merged into 1219
+2026-12-12 18:11:49.678674,SUP-1,customers,1527,status,active,merged,merged into 1362
+2026-12-12 18:11:49.676518,SUP-1,invoices,70183,customer_id,1521,1047,moved from duplicate record
+2026-12-12 18:11:49.676518,SUP-1,invoices,70184,customer_id,1521,1047,moved from duplicate record
+2026-12-12 18:11:49.676518,SUP-1,invoices,70870,customer_id,1523,1230,moved from duplicate record
+2026-12-12 18:11:49.676518,SUP-1,invoices,71284,customer_id,1525,1339,moved from duplicate record
+2026-12-12 18:11:49.676518,SUP-1,invoices,71366,customer_id,1527,1362,moved from duplicate record
+2026-12-12 18:11:49.784192,SUP-10,customers,1010,last_name,Scott ,Scott,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1027,last_name,Young ,Young,removed extra spaces
+2026-12-12 18:11:49.782764,SUP-10,customers,1064,first_name, Elizabeth,Elizabeth,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1142,last_name,Garcia ,Garcia,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1169,last_name,Thompson ,Thompson,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1205,last_name,Lewis ,Lewis,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1291,last_name,Harris ,Harris,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1312,last_name,Young ,Young,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1385,last_name,Rodriguez ,Rodriguez,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1394,last_name,Johnson ,Johnson,removed extra spaces
+2026-12-12 18:11:49.784192,SUP-10,customers,1429,last_name,Clark ,Clark,removed extra spaces
+2026-12-12 18:11:49.699029,SUP-2,invoices,70114,total,151.55,140.72,"recalculated from lines - customer overpaid, refund 10.83"
+2026-12-12 18:11:49.699029,SUP-2,invoices,70243,total,514.19,503.36,"recalculated from lines - customer overpaid, refund 10.83"
+2026-12-12 18:11:49.699029,SUP-2,invoices,70383,total,533.36,522.59,"recalculated from lines - customer overpaid, refund 10.77"
+2026-12-12 18:11:49.699029,SUP-2,invoices,70653,total,112.06,101.29,"recalculated from lines - customer overpaid, refund 10.77"
+2026-12-12 18:11:49.699029,SUP-2,invoices,70754,total,440.7,429.92,"recalculated from lines - customer overpaid, refund 10.78"
+2026-12-12 18:11:49.699029,SUP-2,invoices,70832,total,155.16,144.38,"recalculated from lines - customer overpaid, refund 10.78"
+2026-12-12 18:11:49.699029,SUP-2,invoices,71011,total,205.25,194.39,"recalculated from lines - customer overpaid, refund 10.86"
+2026-12-12 18:11:49.699029,SUP-2,invoices,71035,total,413.76,402.98,"recalculated from lines - customer overpaid, refund 10.78"
+2026-12-12 18:11:49.699029,SUP-2,invoices,71332,total,167.24,156.38,"recalculated from lines - customer overpaid, refund 10.86"
+2026-12-12 18:11:49.732134,SUP-4,customers,1528,all,,inserted from import_batch_1121 row 1,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1529,all,,inserted from import_batch_1121 row 3,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1530,all,,inserted from import_batch_1121 row 4,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1531,all,,inserted from import_batch_1121 row 5,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1532,all,,inserted from import_batch_1121 row 6,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1533,all,,inserted from import_batch_1121 row 7,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1534,all,,inserted from import_batch_1121 row 9,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1535,all,,inserted from import_batch_1121 row 10,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1536,all,,inserted from import_batch_1121 row 11,state corrected to TX
+2026-12-12 18:11:49.732134,SUP-4,customers,1537,all,,inserted from import_batch_1121 row 12,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1538,all,,inserted from import_batch_1121 row 14,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1539,all,,inserted from import_batch_1121 row 16,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1540,all,,inserted from import_batch_1121 row 17,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1541,all,,inserted from import_batch_1121 row 18,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1542,all,,inserted from import_batch_1121 row 19,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1543,all,,inserted from import_batch_1121 row 20,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1544,all,,inserted from import_batch_1121 row 21,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1545,all,,inserted from import_batch_1121 row 22,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1546,all,,inserted from import_batch_1121 row 23,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1547,all,,inserted from import_batch_1121 row 24,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1548,all,,inserted from import_batch_1121 row 25,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1549,all,,inserted from import_batch_1121 row 26,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1550,all,,inserted from import_batch_1121 row 27,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1551,all,,inserted from import_batch_1121 row 29,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1552,all,,inserted from import_batch_1121 row 30,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1553,all,,inserted from import_batch_1121 row 31,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1554,all,,inserted from import_batch_1121 row 32,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1555,all,,inserted from import_batch_1121 row 34,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1556,all,,inserted from import_batch_1121 row 35,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1557,all,,inserted from import_batch_1121 row 36,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1558,all,,inserted from import_batch_1121 row 37,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1559,all,,inserted from import_batch_1121 row 38,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1560,all,,inserted from import_batch_1121 row 39,state corrected to TX
+2026-12-12 18:11:49.732134,SUP-4,customers,1561,all,,inserted from import_batch_1121 row 40,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1562,all,,inserted from import_batch_1121 row 41,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1563,all,,inserted from import_batch_1121 row 42,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1564,all,,inserted from import_batch_1121 row 43,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1565,all,,inserted from import_batch_1121 row 44,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1566,all,,inserted from import_batch_1121 row 45,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1567,all,,inserted from import_batch_1121 row 47,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1568,all,,inserted from import_batch_1121 row 48,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1569,all,,inserted from import_batch_1121 row 49,state corrected to TX
+2026-12-12 18:11:49.732134,SUP-4,customers,1570,all,,inserted from import_batch_1121 row 50,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1571,all,,inserted from import_batch_1121 row 51,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1572,all,,inserted from import_batch_1121 row 54,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1573,all,,inserted from import_batch_1121 row 55,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1574,all,,inserted from import_batch_1121 row 56,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1575,all,,inserted from import_batch_1121 row 57,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1576,all,,inserted from import_batch_1121 row 58,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1577,all,,inserted from import_batch_1121 row 59,clean row
+2026-12-12 18:11:49.732134,SUP-4,customers,1578,all,,inserted from import_batch_1121 row 60,clean row
+2026-12-12 18:11:49.743135,SUP-5,invoices,70009,status,open,paid,paid in full but still open - customer may have received a late notice
+2026-12-12 18:11:49.743135,SUP-5,invoices,70018,status,open,paid,paid in full but still open - customer may have received a late notice
+2026-12-12 18:11:49.743135,SUP-5,invoices,70056,status,open,paid,paid in full but still open - customer may have received a late notice
+2026-12-12 18:11:49.743135,SUP-5,invoices,70060,status,open,paid,paid in full but still open - customer may have received a late notice
+2026-12-12 18:11:49.743135,SUP-5,invoices,70134,status,open,paid,paid in full but still open - customer may have received a late notice
+2026-12-12 18:11:49.743135,SUP-5,invoices,71361,status,open,paid,paid in full but still open - customer may have received a late notice
+2026-12-12 18:11:49.743135,SUP-5,invoices,71948,status,open,paid,paid in full but still open - customer may have received a late notice
+2026-12-12 18:11:49.753784,SUP-6,appointments,50105,tech_id,9,3,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,50259,tech_id,9,12,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,50658,tech_id,9,3,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,50660,tech_id,9,6,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51184,tech_id,9,12,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51191,tech_id,9,12,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51235,tech_id,9,12,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51444,tech_id,9,6,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51446,tech_id,9,6,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51476,tech_id,9,3,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51855,tech_id,9,6,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,51941,tech_id,9,6,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,52161,tech_id,9,3,technician inactive since 2026-11-20
+2026-12-12 18:11:49.753784,SUP-6,appointments,52245,tech_id,9,3,technician inactive since 2026-11-20
+2026-12-12 18:11:49.765665,SUP-8,payments,91839,refund_queue,,205.25,duplicate of payment 91124
+2026-12-12 18:11:49.765665,SUP-8,payments,91840,refund_queue,,166.71,duplicate of payment 91118
+2026-12-12 18:11:49.765665,SUP-8,payments,91841,refund_queue,,281.27,duplicate of payment 90934
+2026-12-12 18:11:49.765665,SUP-8,payments,91842,refund_queue,,139.64,duplicate of payment 90518
+2026-12-12 18:11:49.765665,SUP-8,payments,91843,refund_queue,,139.64,duplicate of payment 91075
+2026-12-12 18:11:49.774617,SUP-9,invoices,70053,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70067,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70096,tax_rate / total,8.25 / 4162.5,0.0825 / 487.13,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70097,tax_rate / total,8.25 / 3875.75,0.0825 / 453.57,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70098,tax_rate / total,8.25 / 3459.5,0.0825 / 404.86,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70135,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70137,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70176,tax_rate / total,8.25 / 1017.5,0.0825 / 119.08,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70194,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70240,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70246,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70326,tax_rate / total,8.25 / 4578.75,0.0825 / 535.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70327,tax_rate / total,8.25 / 3459.5,0.0825 / 404.86,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70328,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70329,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70335,tax_rate / total,8.25 / 1147.0,0.0825 / 134.23,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70368,tax_rate / total,8.25 / 1332.0,0.0825 / 155.88,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70371,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70386,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70393,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70470,tax_rate / total,8.25 / 4393.75,0.0825 / 514.19,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70471,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70488,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70494,tax_rate / total,8.25 / 1332.0,0.0825 / 155.88,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70496,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70498,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70499,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70510,tax_rate / total,8.25 / 1563.25,0.0825 / 182.94,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70515,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70535,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70541,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70546,tax_rate / total,8.25 / 869.5,0.0825 / 101.76,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70581,tax_rate / total,8.25 / 3228.25,0.0825 / 377.79,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70591,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70601,tax_rate / total,8.25 / 1433.75,0.0825 / 167.79,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70684,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70718,tax_rate / total,8.25 / 3228.25,0.0825 / 377.79,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70721,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70733,tax_rate / total,8.25 / 3228.25,0.0825 / 377.79,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70765,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70766,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70779,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70780,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70785,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70787,tax_rate / total,8.25 / 3228.25,0.0825 / 377.79,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70788,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70808,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70809,tax_rate / total,8.25 / 1609.5,0.0825 / 188.36,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70826,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70840,tax_rate / total,8.25 / 2072.0,0.0825 / 242.48,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70841,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70856,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70865,tax_rate / total,8.25 / 4162.5,0.0825 / 487.13,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70867,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70870,tax_rate / total,8.25 / 4162.5,0.0825 / 487.13,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70906,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70910,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70933,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70945,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70947,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70967,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70968,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70969,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70970,tax_rate / total,8.25 / 1285.75,0.0825 / 150.47,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70975,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,70976,tax_rate / total,8.25 / 1202.5,0.0825 / 140.72,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71045,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71108,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71110,tax_rate / total,8.25 / 1748.25,0.0825 / 204.59,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71113,tax_rate / total,8.25 / 1285.75,0.0825 / 150.47,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71116,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71118,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71120,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71122,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71123,tax_rate / total,8.25 / 3459.5,0.0825 / 404.86,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71131,tax_rate / total,8.25 / 3459.5,0.0825 / 404.86,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71142,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71154,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71164,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71181,tax_rate / total,8.25 / 4393.75,0.0825 / 514.19,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71182,tax_rate / total,8.25 / 962.0,0.0825 / 112.58,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71196,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71208,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71209,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71211,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71228,tax_rate / total,8.25 / 2072.0,0.0825 / 242.48,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71233,tax_rate / total,8.25 / 1054.5,0.0825 / 123.41,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71280,tax_rate / total,8.25 / 4162.5,0.0825 / 487.13,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71298,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71307,tax_rate / total,8.25 / 4162.5,0.0825 / 487.13,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71308,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71309,tax_rate / total,8.25 / 2072.0,0.0825 / 242.48,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71316,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71351,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71375,tax_rate / total,8.25 / 1332.0,0.0825 / 155.88,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71376,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71383,tax_rate / total,8.25 / 4486.25,0.0825 / 525.01,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71389,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71412,tax_rate / total,8.25 / 1332.0,0.0825 / 155.88,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71445,tax_rate / total,8.25 / 1748.25,0.0825 / 204.59,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71447,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71448,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71452,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71455,tax_rate / total,8.25 / 4578.75,0.0825 / 535.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71502,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71503,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71518,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71520,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71527,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71528,tax_rate / total,8.25 / 1517.0,0.0825 / 177.53,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71529,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71558,tax_rate / total,8.25 / 3228.25,0.0825 / 377.79,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71560,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71562,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71594,tax_rate / total,8.25 / 1332.0,0.0825 / 155.88,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71595,tax_rate / total,8.25 / 3228.25,0.0825 / 377.79,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71661,tax_rate / total,8.25 / 4162.5,0.0825 / 487.13,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71705,tax_rate / total,8.25 / 1110.0,0.0825 / 129.9,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71708,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71725,tax_rate / total,8.25 / 1517.0,0.0825 / 177.53,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71737,tax_rate / total,8.25 / 1517.0,0.0825 / 177.53,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71738,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71739,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71741,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71770,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71771,tax_rate / total,8.25 / 1517.0,0.0825 / 177.53,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71802,tax_rate / total,8.25 / 1748.25,0.0825 / 204.59,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71833,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71845,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71859,tax_rate / total,8.25 / 1748.25,0.0825 / 204.59,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71868,tax_rate / total,8.25 / 878.75,0.0825 / 102.84,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71893,tax_rate / total,8.25 / 1424.5,0.0825 / 166.71,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71895,tax_rate / total,8.25 / 730.75,0.0825 / 85.52,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71907,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71923,tax_rate / total,8.25 / 1017.5,0.0825 / 119.08,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71935,tax_rate / total,8.25 / 1193.25,0.0825 / 139.64,tax rate entered as a percent
+2026-12-12 18:11:49.774617,SUP-9,invoices,71951,tax_rate / total,8.25 / 1840.75,0.0825 / 215.42000000000002,tax rate entered as a percent

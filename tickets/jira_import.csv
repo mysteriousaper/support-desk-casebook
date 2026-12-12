@@ -1,0 +1,74 @@
+Summary,Issue Type,Priority,Description,Labels
+Customer says half his visit history is missing,Task,High,"Escalated from Tier 1.
+
+Client: San Diego office.
+Customer: John Davis, 4451 Elm St, San Diego.
+
+The customer called and said his account only shows one visit since September, but he paid for three. He also got a welcome email for a 'new account' in September even though he has been a customer since 2025.
+
+Tier 1 notes: I found customer 1047 John Davis with one invoice. Payment history looks fine on that record. Not sure where the other visits went.
+
+Office manager also asks: is this happening to other customers?",tier2
+Invoice total higher than the lines on it,Task,High,"Escalated from Tier 1.
+
+Client: Dallas office.
+
+A commercial customer disputes invoice 70114. They say the lines on the invoice add up to less than the total they were charged. Tier 1 checked the PDF and agrees the numbers do not match, but cannot see why.
+
+Office wants to know if other invoices have the same problem before they send December statements.",tier2
+Evening appointments show on the next day's route,Task,Medium,"Escalated from Tier 1.
+
+Client: San Diego office.
+
+The office manager says the Daily Route Report (route_report) puts late afternoon and evening appointments on the next day. Techs printed tomorrow's route this morning and found today's 5 PM jobs on it. Phoenix office says they noticed something similar but only for jobs after 5 PM.
+
+Tier 1 notes: the appointment itself looks right in the customer's account. Only the report is wrong.",tier2
+Customer import failed for some rows,Task,Medium,"Escalated from Tier 1.
+
+Client: Dallas office.
+
+The Dallas office sent a list of 60 new commercial accounts (table import_batch_1121) and asked us to load them. Tier 1 tried and the import stopped with validation errors. The office wants everything loaded by Monday.
+
+Please validate the file, load what is valid, and tell the office exactly which rows need fixing and why.",tier2
+Customer got a late notice for an invoice he already paid,Task,High,"Escalated from Tier 1.
+
+Client: Phoenix office.
+
+A customer received an overdue reminder for invoice 70134. He sent a card receipt showing he paid it in full. Tier 1 can see a payment on the invoice, but the invoice still says open.
+
+The office is worried that other paid customers are getting reminders too.",tier2
+Next week's jobs still assigned to a technician who left,Task,Medium,"Escalated from Tier 1.
+
+Client: San Diego office.
+
+Technician Derek Shaw left the company on 20 November and was set to inactive. The office just noticed that some upcoming jobs still show him as the technician, and those jobs do not appear on any active tech's route.
+
+They want to know how many jobs are affected and how to stop this happening next time someone leaves.",tier2
+How do I see revenue by service type for November?,Task,Low,"Escalated from Tier 1.
+
+Client: owner, all three offices.
+
+The owner wants November revenue by service type (General Pest, Termite Inspection, and so on) for a meeting with his accountant. Tier 1 could not find a report that splits it this way.
+
+This is a how-to question. Please give him the numbers and explain how he can get them himself next month.",tier2
+Customer charged twice for the same visit,Task,Highest,"Escalated from Tier 1.
+
+Client: Phoenix office.
+
+A customer sent a bank statement showing two identical card charges for invoice 71207, about a minute apart. Tier 1 confirmed two payments on the invoice.
+
+The office needs to refund the customer and wants to know whether anyone else was double charged.",tier2
+Huge tax on Dallas invoices since November,Task,Highest,"Escalated from Tier 1.
+
+Client: Dallas office.
+
+The office says invoices created since early November show sales tax that is many times the invoice amount. Example: a $129 service shows more than $1,000 in tax. They have stopped sending invoices and customers are asking why they have not been billed.
+
+Tier 1 notes: Phoenix and San Diego invoices look normal.",tier2
+Can't find a customer by last name,Task,Low,"Escalated from Tier 1.
+
+Client: Phoenix office.
+
+The front desk searches for a customer named Thompson by last name and gets a list of Thompsons, but the customer on the phone is not one of them. They know he is in the system because he has visits on his account.
+
+Tier 1 notes: search is an exact match on last name.",tier2
